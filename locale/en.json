@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Clean sidebar",
+    "description": "Keeps the left sidebar tidy by default: only Plugins stays pinned, and every other registered panel is moved under More when the page loads, so you do not have to unpin them one by one. Nothing is disabled or uninstalled, and every panel stays available from More. To pin one back temporarily, hover or keyboard-focus its row in More and click the pin on the right. Your manual pin is respected for the rest of that page session unless the entry is re-registered or the sidebar reloads. Pins live only in page memory, so the tidy layout is applied again after a refresh or restart; disable this plugin and refresh the page to restore the official default with every panel pinned."
+  }
+}
